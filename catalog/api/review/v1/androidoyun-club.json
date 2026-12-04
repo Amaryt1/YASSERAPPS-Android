@@ -1,55 +1,60 @@
 {
   "schemaVersion": 1,
   "source": "Android Oyun Club",
-  "generatedAt": 1796271343881,
+  "generatedAt": 1796362367831,
   "status": "metadata_review_only",
   "discoveredPageUrls": 20001,
   "reviewPagesChecked": 24,
-  "total": 9,
+  "total": 10,
   "installable": 0,
   "records": [
     {
-      "name": "Have a Nice Death v1.04 FULL APK – TAM SÜRÜM",
+      "name": "Serious Sam 2 v1.0 FULL APK – TAM SÜRÜM",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Zombies Arent Real v1.45.1 FULL APK – TAM SÜRÜM",
+      "name": "Poppy Playtime Chapter 5 v1.0.20 FULL APK – TAM SÜRÜM",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Trash Truck Simulator v1.7.2 MOD APK – PARA HİLELİ",
+      "name": "Great Conqueror 2 Shogun v3.3.0 MOD APK – PARA HİLELİ",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Everlasting Curse v1.0.30 FULL APK – TAM SÜRÜM",
+      "name": "Door Kickers 2 v1.14.03 FULL APK – TAM SÜRÜM",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "SOVL Fantasy Warfare v1.34.1 FULL APK – TAM SÜRÜM",
+      "name": "Power Suit v1.1.1 MOD APK – PARA HİLELİ",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Have a Nice Death v1.04 FULL APK – TAM SÜRÜM yazısına Ahmad tarafından yapılan yorumlar",
+      "name": "Serious Sam 2 v1.0 FULL APK – TAM SÜRÜM yazısına Atlas tarafından yapılan yorumlar",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Football Manager 27 Mobile v27.1.1 FULL APK – TAM SÜRÜM yazısına Adil tarafından yapılan yorumlar",
+      "name": "Serious Sam 2 v1.0 FULL APK – TAM SÜRÜM yazısına Mirsad tarafından yapılan yorumlar",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "European War 6 1914 v1.3.48 MOD APK – PARA / MADALYA HİLELİ yazısına bayroo tarafından yapılan yorumlar",
+      "name": "C-RAM CIWS Simulator v3.69 MOD APK – PARA HİLELİ yazısına Oec tarafından yapılan yorumlar",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Have a Nice Death v1.04 FULL APK – TAM SÜRÜM yazısına TOPRAK KOÇ tarafından yapılan yorumlar",
+      "name": "Serious Sam 2 v1.0 FULL APK – TAM SÜRÜM yazısına Olcay tarafından yapılan yorumlar",
+      "installable": false,
+      "recordType": "feed_title"
+    },
+    {
+      "name": "Serious Sam 2 v1.0 FULL APK – TAM SÜRÜM yazısına Armut tarafından yapılan yorumlar",
       "installable": false,
       "recordType": "feed_title"
     }

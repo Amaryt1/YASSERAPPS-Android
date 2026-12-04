@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "APKVision",
-  "generatedAt": 1796271343881,
+  "generatedAt": 1796362367831,
   "status": "metadata_review_only",
   "discoveredPageUrls": 6032,
   "reviewPagesChecked": 24,
@@ -12,10 +12,10 @@
       "name": "INSIDE",
       "installable": false,
       "recordType": "structured_application",
-      "softwareVersion": "1.0.240476",
+      "softwareVersion": "1.0.241001",
       "operatingSystem": "Android",
       "applicationCategory": "GameApplication",
-      "fileSize": "1.68 GB"
+      "fileSize": "1.54 GB"
     },
     {
       "name": "1Mobile Market",
