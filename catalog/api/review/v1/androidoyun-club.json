@@ -1,60 +1,55 @@
 {
   "schemaVersion": 1,
   "source": "Android Oyun Club",
-  "generatedAt": 1796478249821,
+  "generatedAt": 1796565322906,
   "status": "metadata_review_only",
-  "discoveredPageUrls": 20001,
-  "reviewPagesChecked": 24,
-  "total": 10,
+  "discoveredPageUrls": 0,
+  "reviewPagesChecked": 1,
+  "total": 9,
   "installable": 0,
   "records": [
     {
-      "name": "Dead God Land Premium v0.0.272 MOD APK – PARA HİLELİ",
+      "name": "Truckful v1.3.0 FULL APK – TAM SÜRÜM",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "CarX Highway Racing v1.76.0 MOD APK – PARA / ARABA HİLELİ",
+      "name": "Matter Sandbox v1.3.0 FULL APK – TAM SÜRÜM",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Smash Hit v1.5.15 MOD APK – Premium / Sınırsız Top HİLELİ",
+      "name": "Piston Lap Build Your Engine v1.0.5 FULL APK – TAM SÜRÜM",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Hill Climb Racing v1.75.0 MOD APK – Para / Elmas",
+      "name": "States of Power v1.0 FULL APK – TAM SÜRÜM",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Portal Companion Collection v1.0.3 FULL APK – TAM SÜRÜM",
+      "name": "Black v1.0 FULL APK – TAM SÜRÜM",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Dead God Land Premium v0.0.272 MOD APK – PARA HİLELİ yazısına İsim yok tarafından yapılan yorumlar",
+      "name": "Truckful v1.3.0 FULL APK – TAM SÜRÜM yazısına John Abruzzi tarafından yapılan yorumlar",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Project Zomboid v42.20 FULL APK – TAM SÜRÜM yazısına Fatih tarafından yapılan yorumlar",
+      "name": "Farming Simulator 26 Mobile v0.0.0.40 MOD APK – PARA HİLELİ yazısına Sait tarafından yapılan yorumlar",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Dead God Land Premium v0.0.272 MOD APK – PARA HİLELİ yazısına Toprak tarafından yapılan yorumlar",
+      "name": "Farming Simulator 26 Mobile v0.0.0.40 MOD APK – PARA HİLELİ yazısına Gtatiryakisi tarafından yapılan yorumlar",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Dead God Land Premium v0.0.272 MOD APK – PARA HİLELİ yazısına reis tarafından yapılan yorumlar",
-      "installable": false,
-      "recordType": "feed_title"
-    },
-    {
-      "name": "PS1 AOClub v1.0 FULL APK – Yüzlerce Playstation 1 Oyunu yazısına Mert tarafından yapılan yorumlar",
+      "name": "Football Manager 27 Mobile v27.0.0 FULL APK – TAM SÜRÜM yazısına emre tarafından yapılan yorumlar",
       "installable": false,
       "recordType": "feed_title"
     }
