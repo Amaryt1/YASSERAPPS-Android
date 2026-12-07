@@ -1,55 +1,40 @@
 {
   "schemaVersion": 1,
   "source": "Android Oyun Club",
-  "generatedAt": 1796565322906,
+  "generatedAt": 1796659692267,
   "status": "metadata_review_only",
-  "discoveredPageUrls": 0,
-  "reviewPagesChecked": 1,
-  "total": 9,
+  "discoveredPageUrls": 20001,
+  "reviewPagesChecked": 24,
+  "total": 6,
   "installable": 0,
   "records": [
     {
-      "name": "Truckful v1.3.0 FULL APK – TAM SÜRÜM",
+      "name": "Dark Sword v2.41 MOD APK – PARA HİLELİ",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Matter Sandbox v1.3.0 FULL APK – TAM SÜRÜM",
+      "name": "Outscape Online Car Simulator v0.1.4 MOD APK – PARA HİLELİ",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Piston Lap Build Your Engine v1.0.5 FULL APK – TAM SÜRÜM",
+      "name": "Laundry Store Simulator v7.1.7 MOD APK – MEGA HİLELİ",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "States of Power v1.0 FULL APK – TAM SÜRÜM",
+      "name": "Truck Simulator Big Rigs v1.6.5 MOD APK – PARA HİLELİ",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Black v1.0 FULL APK – TAM SÜRÜM",
+      "name": "BallSZN Basketball Career v1.8.3 FULL APK – TAM SÜRÜM",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Truckful v1.3.0 FULL APK – TAM SÜRÜM yazısına John Abruzzi tarafından yapılan yorumlar",
-      "installable": false,
-      "recordType": "feed_title"
-    },
-    {
-      "name": "Farming Simulator 26 Mobile v0.0.0.40 MOD APK – PARA HİLELİ yazısına Sait tarafından yapılan yorumlar",
-      "installable": false,
-      "recordType": "feed_title"
-    },
-    {
-      "name": "Farming Simulator 26 Mobile v0.0.0.40 MOD APK – PARA HİLELİ yazısına Gtatiryakisi tarafından yapılan yorumlar",
-      "installable": false,
-      "recordType": "feed_title"
-    },
-    {
-      "name": "Football Manager 27 Mobile v27.0.0 FULL APK – TAM SÜRÜM yazısına emre tarafından yapılan yorumlar",
+      "name": "Dark Sword v2.41 MOD APK – PARA HİLELİ yazısına TOPRAK KOÇ tarafından yapılan yorumlar",
       "installable": false,
       "recordType": "feed_title"
     }
