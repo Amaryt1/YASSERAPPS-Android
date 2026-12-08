@@ -1,40 +1,60 @@
 {
   "schemaVersion": 1,
   "source": "Android Oyun Club",
-  "generatedAt": 1796659692267,
+  "generatedAt": 1796745252237,
   "status": "metadata_review_only",
   "discoveredPageUrls": 20001,
   "reviewPagesChecked": 24,
-  "total": 6,
+  "total": 10,
   "installable": 0,
   "records": [
     {
-      "name": "Dark Sword v2.41 MOD APK – PARA HİLELİ",
+      "name": "REPLACED v1.0.2 FULL APK – TAM SÜRÜM",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Outscape Online Car Simulator v0.1.4 MOD APK – PARA HİLELİ",
+      "name": "Faceminer v1.0 FULL APK – TAM SÜRÜM",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Laundry Store Simulator v7.1.7 MOD APK – MEGA HİLELİ",
+      "name": "Tiny Bookshop v1.1.6.486 FULL APK – TAM SÜRÜM",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Truck Simulator Big Rigs v1.6.5 MOD APK – PARA HİLELİ",
+      "name": "Subway Surfers City v2.8.0 MOD APK – PARA HİLELİ",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "BallSZN Basketball Career v1.8.3 FULL APK – TAM SÜRÜM",
+      "name": "Devour Idle RPG v2.1.6 MOD APK – PARA HİLELİ",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Dark Sword v2.41 MOD APK – PARA HİLELİ yazısına TOPRAK KOÇ tarafından yapılan yorumlar",
+      "name": "Faceminer v1.0 FULL APK – TAM SÜRÜM yazısına Samet tarafından yapılan yorumlar",
+      "installable": false,
+      "recordType": "feed_title"
+    },
+    {
+      "name": "NFS Underground 2 v1.1 FULL APK – TAM SÜRÜM yazısına Berke tarafından yapılan yorumlar",
+      "installable": false,
+      "recordType": "feed_title"
+    },
+    {
+      "name": "Mortal Kombat X v1.19.0 MOD APK – MEGA HİLELİ yazısına Ali tarafından yapılan yorumlar",
+      "installable": false,
+      "recordType": "feed_title"
+    },
+    {
+      "name": "Faceminer v1.0 FULL APK – TAM SÜRÜM yazısına mertt tarafından yapılan yorumlar",
+      "installable": false,
+      "recordType": "feed_title"
+    },
+    {
+      "name": "Faceminer v1.0 FULL APK – TAM SÜRÜM yazısına Ümit tarafından yapılan yorumlar",
       "installable": false,
       "recordType": "feed_title"
     }
