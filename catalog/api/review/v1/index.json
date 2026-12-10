@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796840575179,
+  "generatedAt": 1796933247296,
   "mode": "metadata_review_only",
-  "workflowRun": 48372621888,
+  "workflowRun": 48635723706,
   "sources": [
     {
       "name": "Android Oyun Club",
       "path": "androidoyun-club.json",
       "discoveredPageUrls": 20001,
-      "reviewedRecords": 10,
+      "reviewedRecords": 9,
       "installable": 0
     },
     {
