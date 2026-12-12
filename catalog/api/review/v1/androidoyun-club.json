@@ -1,55 +1,60 @@
 {
   "schemaVersion": 1,
   "source": "Android Oyun Club",
-  "generatedAt": 1797024132183,
+  "generatedAt": 1797105759854,
   "status": "metadata_review_only",
   "discoveredPageUrls": 20001,
   "reviewPagesChecked": 24,
-  "total": 9,
+  "total": 10,
   "installable": 0,
   "records": [
     {
-      "name": "Coffee Talk 2 v1.2.1 FULL APK – TAM SÜRÜM",
+      "name": "NFS Underground v1.0 FULL APK – TAM SÜRÜM",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Leos Fortune v1.0.12 FULL APK – TAM SÜRÜM",
+      "name": "Dealers Life Legend v1.006 MOD APK – PARA HİLELİ",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Farming Simulator 26 Mobile v1.6.0 MOD APK – PARA HİLELİ",
+      "name": "My Child New Beginnings v1.0.041 MOD APK – MEGA HİLELİ",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Bendy Lone Wolf v2.1.0 FULL APK – TAM SÜRÜM",
+      "name": "Grand War 2 v1286.0 MOD APK – MEGA HİLELİ",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Horn v3.0.1 FULL APK – TAM SÜRÜM",
+      "name": "Ninja Arashi 3 v1.8 MOD APK – PARA HİLELİ",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Scarface The World Is Yours v1.1 FULL APK – TAM SÜRÜM yazısına Burak tarafından yapılan yorumlar",
+      "name": "NFS Underground v1.0 FULL APK – TAM SÜRÜM yazısına Gökhan tarafından yapılan yorumlar",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Leos Fortune v1.0.12 FULL APK – TAM SÜRÜM yazısına RAFO19AZE tarafından yapılan yorumlar",
+      "name": "Taxi Tashkent Car Simulator v1.4.0 MOD APK – PARA HİLELİ yazısına Aze.mm tarafından yapılan yorumlar",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Coffee Talk 2 v1.2.1 FULL APK – TAM SÜRÜM yazısına RAFO19AZE tarafından yapılan yorumlar",
+      "name": "NFS Underground v1.0 FULL APK – TAM SÜRÜM yazısına Halil tarafından yapılan yorumlar",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Outscape Online Car Simulator v0.1.4 MOD APK – PARA HİLELİ yazısına Kuzey tarafından yapılan yorumlar",
+      "name": "DynoRacer Racing Car Tuning v1.0.7 MOD APK – PARA HİLELİ yazısına Kefe tarafından yapılan yorumlar",
+      "installable": false,
+      "recordType": "feed_title"
+    },
+    {
+      "name": "NFS Underground v1.0 FULL APK – TAM SÜRÜM yazısına Safa tarafından yapılan yorumlar",
       "installable": false,
       "recordType": "feed_title"
     }
