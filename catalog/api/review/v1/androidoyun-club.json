@@ -1,60 +1,60 @@
 {
   "schemaVersion": 1,
   "source": "Android Oyun Club",
-  "generatedAt": 1797435500597,
+  "generatedAt": 1797506122760,
   "status": "metadata_review_only",
-  "discoveredPageUrls": 20001,
-  "reviewPagesChecked": 24,
+  "discoveredPageUrls": 0,
+  "reviewPagesChecked": 1,
   "total": 10,
   "installable": 0,
   "records": [
+    {
+      "name": "Esports Manager 2026 v1.0.4.20260723 FULL APK – TAM SÜRÜM",
+      "installable": false,
+      "recordType": "feed_title"
+    },
+    {
+      "name": "Drift Legends v1.9.36 MOD APK – PARA HİLELİ",
+      "installable": false,
+      "recordType": "feed_title"
+    },
+    {
+      "name": "World Conqueror 4 v1.31.0 MOD APK – MEGA HİLELİ",
+      "installable": false,
+      "recordType": "feed_title"
+    },
+    {
+      "name": "FlatOut 2 v1.0 FULL APK – TAM SÜRÜM",
+      "installable": false,
+      "recordType": "feed_title"
+    },
     {
       "name": "Titan Quest Ultimate Edition v3.0.5407 FULL APK – TAM SÜRÜM",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Vampire Survivors v1.17.121 MOD APK – PARA HİLELİ",
+      "name": "FlatOut 2 v1.0 FULL APK – TAM SÜRÜM yazısına Bilinmiyor tarafından yapılan yorumlar",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Dome Keeper v1.0.0.407 FULL APK – TAM SÜRÜM",
+      "name": "Drift Legends v1.9.36 MOD APK – PARA HİLELİ yazısına Taha tarafından yapılan yorumlar",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Phenom Soccer v1.40.0 MOD APK – PARA HİLELİ",
+      "name": "Drift Legends v1.9.36 MOD APK – PARA HİLELİ yazısına KAAN tarafından yapılan yorumlar",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Minecraft v1.27.0.22 / 1.26.71.1 FULL APK (BETA / FİNAL)",
+      "name": "Steel And Flesh 2 v2.3.1 MOD APK – MEGA HİLELİ yazısına Batın tarafından yapılan yorumlar",
       "installable": false,
       "recordType": "feed_title"
     },
     {
-      "name": "Titan Quest Ultimate Edition v3.0.5407 FULL APK – TAM SÜRÜM yazısına Ahmet tarafından yapılan yorumlar",
-      "installable": false,
-      "recordType": "feed_title"
-    },
-    {
-      "name": "Black v1.0 FULL APK – TAM SÜRÜM yazısına Ihsan tarafından yapılan yorumlar",
-      "installable": false,
-      "recordType": "feed_title"
-    },
-    {
-      "name": "Traffic Rider v2.20 MOD APK – PARA HİLELİ yazısına Özdemir tarafından yapılan yorumlar",
-      "installable": false,
-      "recordType": "feed_title"
-    },
-    {
-      "name": "Vampire Survivors v1.17.121 MOD APK – PARA HİLELİ yazısına Aziz tarafından yapılan yorumlar",
-      "installable": false,
-      "recordType": "feed_title"
-    },
-    {
-      "name": "Payback 3 v3.0.0 MOD APK – PARA HİLELİ yazısına GigaArda tarafından yapılan yorumlar",
+      "name": "Drift Legends v1.9.36 MOD APK – PARA HİLELİ yazısına Mustafa tarafından yapılan yorumlar",
       "installable": false,
       "recordType": "feed_title"
     }
